@@ -3,6 +3,16 @@ entries:
   radar-agent-chart:
   - apiVersion: v2
     appVersion: 0.1.0
+    created: "2026-12-15T10:45:04.784577906Z"
+    description: Radar Agent unified collector runtime
+    digest: 18f10e1dd4a5d92106d6ee057bf9ae84299c1fd7ef89f714fd28cf7fe1ab6fb8
+    name: radar-agent-chart
+    type: application
+    urls:
+    - https://RiziqStankovic.github.io/radar-obs/radar-agent-chart-0.1.10.tgz
+    version: 0.1.10
+  - apiVersion: v2
+    appVersion: 0.1.0
     created: "2026-09-25T04:41:11.057871291Z"
     description: Radar Agent unified collector runtime
     digest: f9c979c6e3c49af7bfe6c96b86c21edbd319a389060747bb1bffb996a17d4757
@@ -101,4 +111,4 @@ entries:
     urls:
     - https://RiziqStankovic.github.io/radar-obs/radar-agent-chart-0.1.0.tgz
     version: 0.1.0
-generated: "2026-09-25T04:41:11.056848286Z"
+generated: "2026-12-15T10:45:04.784039552Z"
