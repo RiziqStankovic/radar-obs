@@ -31,6 +31,8 @@ agent:
       logs: true
     otlp:
       enabled: true
+      # Disable only trace forwarding; OTLP metrics and logs stay enabled.
+      tracesEnabled: true
     cluster:
       enabled: false
       ownership: leader

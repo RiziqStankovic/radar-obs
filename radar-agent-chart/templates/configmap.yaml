@@ -147,10 +147,12 @@ data:
     service:
       extensions: [health_check, k8s_leader_elector]
       pipelines:
+{{- if .Values.agent.collectors.otlp.tracesEnabled }}
         traces:
           receivers: [otlp]
           processors: [memory_limiter, batch]
           exporters: [otlphttp/radar-gateway]
+{{- end }}
         metrics:
           receivers:
             - otlp
